@@ -1,0 +1,40 @@
+{
+  "name": "Certificate",
+  "type": "object",
+  "properties": {
+    "qualification": {
+      "type": "string",
+      "enum": [
+        "N1-N6 Electrical Engineering",
+        "N+ AND A+ Completion Certificate",
+        "Heights & Safety Certificate",
+        "Grade 12 Matric",
+        "Code 10 Driver's License",
+        "CAPACITI AI Bootcamp",
+        "CAPACITI Professional Development"
+      ],
+      "description": "The qualification this certificate belongs to"
+    },
+    "title": {
+      "type": "string",
+      "description": "Certificate title or name"
+    },
+    "description": {
+      "type": "string",
+      "description": "Optional description of the certificate"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "URL to the uploaded certificate file"
+    },
+    "file_type": {
+      "type": "string",
+      "description": "Type of file (pdf, image, etc.)"
+    }
+  },
+  "required": [
+    "qualification",
+    "title",
+    "file_url"
+  ]
+}

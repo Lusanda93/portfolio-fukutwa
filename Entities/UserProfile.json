@@ -1,0 +1,24 @@
+{
+  "name": "UserProfile",
+  "type": "object",
+  "properties": {
+    "profile_photo_url": {
+      "type": "string",
+      "description": "URL to profile photo"
+    },
+    "resume_url": {
+      "type": "string",
+      "description": "URL to uploaded resume"
+    },
+    "tagline": {
+      "type": "string",
+      "default": "Rooted in Craft. Rising with Purpose.",
+      "description": "Personal tagline"
+    },
+    "bio": {
+      "type": "string",
+      "description": "Full biography"
+    }
+  },
+  "required": []
+}
